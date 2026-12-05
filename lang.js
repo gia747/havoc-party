@@ -1069,6 +1069,105 @@
     },
   };
   for (const id of Object.keys(L)) Object.assign(T[id] || (T[id] = {}), L[id]);
+  const PJ = {
+    en: {
+      pj_h: 'More from SheGoz Technologies',
+      pj_shegoz: 'Women-first rides, food & parcel delivery in Egypt — verified captains, live GPS tracking, 24/7 support.',
+      pj_guidano: 'Egypt travel platform — book licensed local tour guides, personalised trips, real-time tracking.',
+      pj_vexo: 'Learning marketplace — verified tutors, live 1-on-1 lessons, self-paced courses, XP & leaderboards.',
+      pj_blobby: 'Pocket arcade for ages 6-12 — 33 mini-games in 6 categories of party fun.',
+      pj_alhaq: 'Free Islamic companion — Quran with audio, prayer times, Qibla, Azkar & Hadith in 16 languages.',
+    },
+    ar: {
+      pj_h: 'المزيد من SheGoz Technologies',
+      pj_shegoz: 'مشاوير بأولوية للسيدات وتوصيل طعام وطرود في مصر — كباتن موثّقون، تتبع GPS مباشر، دعم 24/7.',
+      pj_guidano: 'منصة السياحة المصرية — احجز مرشدين محليين مرخّصين، رحلات مخصّصة، تتبع مباشر.',
+      pj_vexo: 'سوق تعليمي — مدرّسون موثّقون، دروس مباشرة فردية، كورسات بإيقاعك الخاص، نقاط ولوحات صدارة.',
+      pj_blobby: 'أركيد جيب للأعمار من 6 لـ 12 سنة — 33 لعبة مصغّرة في 6 فئات من المرح.',
+      pj_alhaq: 'رفيق إسلامي مجاني — القرآن بالصوت، مواقيت الصلاة، القبلة، الأذكار والحديث بـ 16 لغة.',
+    },
+    fr: {
+      pj_h: 'Plus de SheGoz Technologies',
+      pj_shegoz: 'Courses women-first, livraison de repas et colis en Égypte — capitaines vérifiés, GPS en direct, assistance 24/7.',
+      pj_guidano: 'Plateforme de voyage en Égypte — réservez des guides locaux agréés, voyages personnalisés, suivi en temps réel.',
+      pj_vexo: 'Marché d’apprentissage — tuteurs vérifiés, cours particuliers en direct, cours à votre rythme, XP et classements.',
+      pj_blobby: 'Arcade de poche pour les 6-12 ans — 33 mini-jeux dans 6 catégories.',
+      pj_alhaq: 'Compagnon islamique gratuit — Coran audio, horaires de prière, Qibla, Azkar et Hadith en 16 langues.',
+    },
+    de: {
+      pj_h: 'Mehr von SheGoz Technologies',
+      pj_shegoz: 'Frauen-First-Fahrten, Essens- & Paketlieferung in Ägypten — verifizierte Kapitäne, Live-GPS, 24/7-Support.',
+      pj_guidano: 'Ägypten-Reiseplattform — lizenzierte lokale Reiseführer buchen, personalisierte Trips, Echtzeit-Tracking.',
+      pj_vexo: 'Lern-Marktplatz — verifizierte Tutoren, Live-Einzelunterricht, Kurse im eigenen Tempo, XP & Bestenlisten.',
+      pj_blobby: 'Taschen-Arcade für 6- bis 12-Jährige — 33 Minispiele in 6 Kategorien.',
+      pj_alhaq: 'Kostenloser islamischer Begleiter — Koran mit Audio, Gebetszeiten, Qibla, Azkar & Hadith in 16 Sprachen.',
+    },
+    nl: {
+      pj_h: 'Meer van SheGoz Technologies',
+      pj_shegoz: 'Vrouwen-eerst ritten, maaltijd- & pakketbezorging in Egypte — geverifieerde kapiteins, live gps, 24/7 support.',
+      pj_guidano: 'Egypte-reisplatform — boek erkende lokale gidsen, persoonlijke trips, realtime tracking.',
+      pj_vexo: 'Leerplatform — geverifieerde tutoren, live 1-op-1 lessen, cursussen in eigen tempo, XP & ranglijsten.',
+      pj_blobby: 'Zakarcade voor 6-12 jaar — 33 minigames in 6 categorieën.',
+      pj_alhaq: 'Gratis islamitische metgezel — Koran met audio, gebedstijden, Qibla, Azkar & Hadith in 16 talen.',
+    },
+    ru: {
+      pj_h: 'Ещё от SheGoz Technologies',
+      pj_shegoz: 'Поездки с приоритетом для женщин, доставка еды и посылок в Египте — проверенные капитаны, GPS онлайн, поддержка 24/7.',
+      pj_guidano: 'Туристическая платформа Египта — бронируйте лицензированных местных гидов, персональные поездки, отслеживание в реальном времени.',
+      pj_vexo: 'Образовательная платформа — проверенные репетиторы, живые уроки один на один, курсы в своём темпе, XP и рейтинги.',
+      pj_blobby: 'Карманная аркада для детей 6-12 лет — 33 мини-игры в 6 категориях.',
+      pj_alhaq: 'Бесплатный исламский помощник — Коран с озвучкой, время намаза, кибла, азкары и хадисы на 16 языках.',
+    },
+    zh: {
+      pj_h: 'SheGoz Technologies 更多产品',
+      pj_shegoz: '埃及女性优先的打车、餐饮和包裹配送平台 — 认证司机、实时GPS、全天候客服。',
+      pj_guidano: '埃及旅游平台 — 预订持证当地导游,个性化行程,实时追踪。',
+      pj_vexo: '在线学习平台 — 认证导师、一对一实时课程、自主学习课程、经验值与排行榜。',
+      pj_blobby: '适合6-12岁儿童的口袋游戏厅 — 6大类33款迷你游戏。',
+      pj_alhaq: '免费伊斯兰伴侣应用 — 有声古兰经、礼拜时间、朝向、赞词与圣训,支持16种语言。',
+    },
+    ja: {
+      pj_h: 'SheGoz Technologies のその他の製品',
+      pj_shegoz: 'エジプトの女性優先ライド&フード・荷物配送 — 認証済みキャプテン、リアルタイムGPS、24時間サポート。',
+      pj_guidano: 'エジプト旅行プラットフォーム — 免許を持つ現地ガイドの予約、パーソナルな旅、リアルタイム追跡。',
+      pj_vexo: '学習マーケットプレイス — 認証済み講師、ライブ1対1レッスン、自分のペースで学べるコース、XPとランキング。',
+      pj_blobby: '6〜12歳向けポケットアーケード — 6カテゴリー33のミニゲーム。',
+      pj_alhaq: '無料のイスラム・コンパニオン — 音声付きクルアーン、礼拝時間、キブラ、アズカール、ハディースを16言語で。',
+    },
+    ko: {
+      pj_h: 'SheGoz Technologies의 다른 프로젝트',
+      pj_shegoz: '이집트 여성 우선 라이드·음식 및 택배 배달 — 인증된 캡틴, 실시간 GPS, 24/7 지원.',
+      pj_guidano: '이집트 여행 플랫폼 — 공인 현지 투어 가이드 예약, 맞춤 여행, 실시간 추적.',
+      pj_vexo: '학습 마켓플레이스 — 인증 튜터, 실시간 1:1 레슨, 자율 학습 코스, XP와 리더보드.',
+      pj_blobby: '6-12세를 위한 포켓 아케이드 — 6개 카테고리의 미니게임 33개.',
+      pj_alhaq: '무료 이슬람 동반자 — 오디오 꾸란, 기도 시간, 키블라, 아즈카르, 하디스를 16개 언어로.',
+    },
+    ms: {
+      pj_h: 'Lagi daripada SheGoz Technologies',
+      pj_shegoz: 'Perjalanan mesra wanita, penghantaran makanan & bungkusan di Mesir — kapten disahkan, GPS langsung, sokongan 24/7.',
+      pj_guidano: 'Platform pelancongan Mesir — tempah pemandu pelancong tempatan berlesen, perjalanan peribadi, penjejakan masa nyata.',
+      pj_vexo: 'Pasaran pembelajaran — tutor disahkan, kelas langsung satu-ke-satu, kursus mengikut rentak sendiri, XP & papan pendahulu.',
+      pj_blobby: 'Arked poket untuk usia 6-12 — 33 permainan mini dalam 6 kategori.',
+      pj_alhaq: 'Teman Islam percuma — Quran dengan audio, waktu solat, kiblat, zikir & hadis dalam 16 bahasa.',
+    },
+    id: {
+      pj_h: 'Lainnya dari SheGoz Technologies',
+      pj_shegoz: 'Perjalanan mengutamakan wanita, antar makanan & paket di Mesir — kapten terverifikasi, GPS langsung, dukungan 24/7.',
+      pj_guidano: 'Platform wisata Mesir — pesan pemandu wisata lokal berlisensi, perjalanan personal, pelacakan real-time.',
+      pj_vexo: 'Pasar belajar — tutor terverifikasi, les privat langsung, kursus mandiri, XP & papan peringkat.',
+      pj_blobby: 'Arkade saku untuk usia 6-12 — 33 gim mini dalam 6 kategori.',
+      pj_alhaq: 'Sahabat Islami gratis — Quran bersuara, waktu shalat, kiblat, zikir & hadis dalam 16 bahasa.',
+    },
+    vi: {
+      pj_h: 'Thêm từ SheGoz Technologies',
+      pj_shegoz: 'Đi xe ưu tiên phụ nữ, giao đồ ăn & bưu kiện tại Ai Cập — tài xế đã xác minh, GPS trực tiếp, hỗ trợ 24/7.',
+      pj_guidano: 'Nền tảng du lịch Ai Cập — đặt hướng dẫn viên địa phương có giấy phép, chuyến đi cá nhân hóa, theo dõi thời gian thực.',
+      pj_vexo: 'Chợ học tập — gia sư đã xác minh, buổi học trực tiếp 1-kèm-1, khóa học theo nhịp riêng, XP & bảng xếp hạng.',
+      pj_blobby: 'Máy chơi game bỏ túi cho tuổi 6-12 — 33 trò chơi mini trong 6 thể loại.',
+      pj_alhaq: 'Trợ lý Hồi giáo miễn phí — Kinh Quran có âm thanh, giờ cầu nguyện, hướng Qibla, Azkar & Hadith bằng 16 ngôn ngữ.',
+    },
+  };
+  for (const id of Object.keys(PJ)) Object.assign(T[id] || (T[id] = {}), PJ[id]);
   let cur = 'en';
   window.hpT = (k) => (T[cur] && T[cur][k]) || T.en[k] || k;
 
